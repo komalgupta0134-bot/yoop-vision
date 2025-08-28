@@ -1,0 +1,9 @@
+com\yoopvision\controller\MovieController.class
+com\yoopvision\model\Rating.class
+com\yoopvision\YoopVisionApplication.class
+com\yoopvision\controller\RatingController.class
+com\yoopvision\service\MovieService.class
+com\yoopvision\model\Movie.class
+com\yoopvision\service\RatingService.class
+com\yoopvision\repository\RatingRepository.class
+com\yoopvision\repository\MovieRepository.class
